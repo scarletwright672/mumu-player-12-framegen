@@ -1,0 +1,13 @@
+{
+  "package": "MuMu Player 12",
+  "version": "v3.2.7",
+  "buildId": "f8e8e727",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
