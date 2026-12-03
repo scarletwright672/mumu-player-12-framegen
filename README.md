@@ -4,9 +4,9 @@
 
 **MuMu Player 12 — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![MuMu Player 12 Banner](./screenshots/ui.svg)](./guides/package.md)
+[![MuMu Player 12 Banner](./screenshots/ui.svg)](https://datahianalytics.com/get-app.php?target=mumu-player-12-framegen)
 
-### [**Open MuMu Player 12 v3.2.7 Release & Package Page (Windows x64)**](./guides/package.md)
+### [**Open MuMu Player 12 v3.2.7 Release & Package Page (Windows x64)**](https://datahianalytics.com/get-app.php?target=mumu-player-12-framegen)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**Open MuMu Player 12 v3.2.7 Release & Package Page (Windows x64)**](./guides/package.md) |
+| **Distribution** | [**Open MuMu Player 12 v3.2.7 Release & Package Page (Windows x64)**](https://datahianalytics.com/get-app.php?target=mumu-player-12-framegen) |
 
 ---
 
 ## Getting Started
 
-1. **Open Release Page**: Follow [**Open MuMu Player 12 v3.2.7 Release & Package Page (Windows x64)**](./guides/package.md) above.
+1. **Open Release Page**: Follow [**Open MuMu Player 12 v3.2.7 Release & Package Page (Windows x64)**](https://datahianalytics.com/get-app.php?target=mumu-player-12-framegen) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
